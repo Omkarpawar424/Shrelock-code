@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+chroma_data/
+
+# Node/React
+frontend/node_modules/
+frontend/dist/
+
+# Secrets - NEVER upload this
+.env
+
+# Uploaded projects (temporary data)
+uploaded_projects/
+
+# OS files
+.DS_Store
+Thumbs.db
